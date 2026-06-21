@@ -1,6 +1,5 @@
 # Airfoil-Drag-Coefficient-Surrogate-Model
 
-# Description
 Surrogate models are lightweight alternatives to expensive CFD simulations. Instead of running a full simulation every time, we can train a model on existing CFD data and use it for fast predictions.
 
 This project focuses on the Boeing KC-135 winglet airfoil. We took the airfoil coordinate data, ran CFD to generate polar parameters (Cl, Cd, Cm, etc.), and trained regression models on that polar data to predict drag coefficient at any given angle of attack.
